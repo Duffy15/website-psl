@@ -7,33 +7,35 @@
     <title>Przegląd Prasy - PSL Krotoszyn</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" rel="stylesheet">
-     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="page-content-wrapper">
          <header class="main-header">
              <nav class="main-nav container">
-                <div class="logo"> <a href="index.html"><i class="ph ph-clover logo-icon"></i> PSL Krotoszyn</a></div>
+                <div class="logo"> <a href="index.html"><i class="ph ph-clover logo-icon" aria-hidden="true"></i> PSL Krotoszyn</a></div>
                 <ul>
                    <li><a href="index.html">Strona Główna</a></li>
                     <li><a href="aktualnosci.html">Aktualności</a></li>
+                    <li><a href="ludowcy.html">Ludowcy</a></li>
                     <li><a href="galeria.html">Galeria zdjęć</a></li>
                     <li><a href="prasa.html">Przegląd prasy</a></li>
                     <li><a href="jak-wstapic.html">Jak wstąpić?</a></li>
                     <li><a href="kontakt.html">Kontakt</a></li>
                 </ul>
-                <button class="hamburger-menu" aria-label="Toggle Menu" aria-expanded="false"><i class="ph ph-list"></i></button>
+                <button class="hamburger-menu" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-nav"><i class="ph ph-list" aria-hidden="true"></i></button>
             </nav>
         </header>
-         <div class="mobile-nav-overlay">
-             <button class="close-nav" aria-label="Close Menu"><i class="ph ph-x"></i></button>
+         <div class="mobile-nav-overlay" id="mobile-nav">
+             <button class="close-nav" type="button" aria-label="Zamknij menu"><i class="ph ph-x" aria-hidden="true"></i></button>
             <nav class="overlay-nav">
                  <ul>
                     <li><a href="index.html">Strona Główna</a></li>
                     <li><a href="aktualnosci.html">Aktualności</a></li>
+                    <li><a href="ludowcy.html">Ludowcy</a></li>
                     <li><a href="franciszek-marszalek.html">Franciszek Marszałek</a></li>
                     <li><a href="galeria.html">Galeria zdjęć</a></li>
                     <li><a href="prasa.html">Przegląd prasy</a></li>
@@ -103,7 +105,7 @@
                 <p>© <span id="currentYear"></span> PSL Krotoszyn. Wszelkie prawa zastrzeżone.</p>
             </div>
         </footer>
-    </div> <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="script.js"></script>
+    </div>
+    <script src="script.js" defer></script>
 </body>
 </html>
