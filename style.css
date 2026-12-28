@@ -1,5 +1,5 @@
 /* ======================================== */
-/* style.css - PSL Krotoszyn (v9 - Final Swiper Integration & Styles) */
+/* style.css - PSL Krotoszyn */
 /* ======================================== */
 
 /* --- Root Variables --- */
@@ -15,8 +15,8 @@
     --link-color: #1A5276; /* A contrasting link color */
 
     /* Fonts */
-    --font-heading: 'Inter', sans-serif; /* Using Poppins */
-    --font-body: 'Inter', sans-serif;    /* Using Poppins */
+    --font-heading: 'Inter', sans-serif;
+    --font-body: 'Inter', sans-serif;
 
     /* Layout */
     --container-width: 1140px;
@@ -24,35 +24,9 @@
 
     /* Transitions & Animations */
     --transition-speed: 0.3s ease;
-    --animation-delay: 0.1s;
-    --header-transition-speed: 0.4s ease-out;
-    --overlay-transition-speed: 0.5s cubic-bezier(0.77, 0, 0.175, 1);
-    --light-fade-duration: 4s; /* For background lights if used */
 
     /* Other Colors */
-    --color-card-bg-dark: rgba(31, 43, 62, 0.65); /* Example, adjust if needed */
-    --glass-blur: 8px; /* Example, adjust if needed */
-    --nav-bg: rgba(30, 132, 73, 0.9); /* Slightly transparent green nav */
-    --footer-bg: #2c3e50; /* Dark footer */
-    --button-tertiary-bg: rgba(255, 255, 255, 0.1);
-    --button-tertiary-text: var(--light-text);
-    --button-tertiary-hover-bg: rgba(255, 255, 255, 0.2);
-    --section-separator-color: rgba(0, 0, 0, 0.08); /* Lighter separator */
     --overlay-bg: #1E8449; /* Match header */
-    --color-accent: var(--psl-green); /* Use green as main accent */
-
-    /* Variables needed for background lights JS (if re-enabled later) */
-    --light-blue-opacity: 0;
-    --light-pink-opacity: 0;
-    --light-blue-x: 10%; --light-blue-y: 10%; --light-blue-size: 45vmax;
-    --light-pink-x: 90%; --light-pink-y: 90%; --light-pink-size: 45vmax;
-    --light-color-blue: rgba(0, 123, 255, 0.65);
-    --light-color-pink: rgba(233, 69, 96, 0.65);
-
-    /* Variables for interactive logo JS (if re-enabled later) */
-     --logo-mouse-x: 50%;
-     --logo-mouse-y: 50%;
-     /* --logo-light-color: var(--light-color-blue); */
 }
 
 /* --- Basic Reset & Defaults --- */
@@ -67,7 +41,6 @@ body {
     flex-direction: column;
     min-height: 100vh;
     overflow-x: hidden;
-    /* background: transparent !important; */ /* Only needed if using .background-lights */
 }
 
 /* --- Page Wrapper & Layout --- */
@@ -96,8 +69,7 @@ section:nth-child(even) { background-color: var(--light-grey); }
 img { max-width: 100%; height: auto; display: block; }
 
 /* --- Header & Navigation --- */
-.main-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: var(--psl-green); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); height: var(--header-height); transition: transform var(--header-transition-speed); }
-.header-hidden { transform: translateY(-100%); }
+.main-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background-color: var(--psl-green); box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); height: var(--header-height); }
 .main-nav { display: flex; justify-content: space-between; align-items: center; height: 100%; }
 
 .logo a {
@@ -159,9 +131,7 @@ img { max-width: 100%; height: auto; display: block; }
 .cta-button.large { padding: 15px 35px; font-size: 1.1rem; }
 
 /* --- Hero Section --- */
-/* --- Hero Section --- */
 .hero-section {
-    /* background-color: var(--light-grey); */ /* REMOVE background color */
     position: relative; /* Needed for absolute positioning of background */
     overflow: hidden;   /* Hide anything spilling out */
     text-align: center;
@@ -200,11 +170,8 @@ img { max-width: 100%; height: auto; display: block; }
 
 .hero-content {
     max-width: 800px;
-    position: relative; /* Keep */
-    z-index: 1;         /* Keep */
-    /* background-color: rgba(0, 0, 0, 0.4); */ /* <<< REMOVE */
-    /* padding: 30px 40px; */ /* <<< REMOVE */
-    /* border-radius: 8px; */ /* <<< REMOVE */
+    position: relative;
+    z-index: 1;
     /* Text is now directly on images */
 }
 /* Update text styles within hero for readability */
@@ -220,7 +187,7 @@ img { max-width: 100%; height: auto; display: block; }
     max-width: 60ch; /* Limit line length for readability */
     margin-left: auto;  /* Center the paragraph block */
     margin-right: auto; /* Center the paragraph block */
-    text-align: center; /* <<< ADD THIS LINE to center text lines */
+    text-align: center;
 }
 /* Add/Update this rule for buttons inside hero */
 .hero-content .cta-button {
@@ -337,8 +304,8 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* --- Footer --- */
 .main-footer {
-    background-color: var(--psl-green-dark); /* <<< CHANGED to Dark Green */
-    color: var(--light-text); /* <<< CHANGED to Opaque White */
+    background-color: var(--psl-green-dark);
+    color: var(--light-text);
     text-align: center;
     padding: 0;
     font-size: 0.85rem;
@@ -347,13 +314,12 @@ img { max-width: 100%; height: auto; display: block; }
     opacity: 1;
 }
 .main-footer .container { border-top: none; padding-top: 30px; padding-bottom: 30px; width: 90%; max-width: var(--container-width); margin-left: auto; margin-right: auto; }
-.main-footer p { margin-bottom: 0.4rem; line-height: 1.6; }
+.main-footer p { color: var(--light-text); margin-bottom: 0.4rem; line-height: 1.6; }
 .main-footer .container p { text-align: center !important; max-width: 65ch; margin-left: auto; margin-right: auto; }
 
 
 /* --- Subpage Specific Styles --- */
 /* Aktualnosci Page */
-.news-list-container { /* Add specific styles if needed */ }
 .news-list-item { display: flex; flex-direction: column; gap: 20px; border-bottom: 1px solid var(--medium-grey); padding-bottom: 30px; margin-bottom: 30px; }
 .news-list-item:last-child { border-bottom: none; margin-bottom: 0; }
 .news-list-image { width: 100%; max-width: 300px; height: auto; object-fit: cover; border-radius: 4px; flex-shrink: 0; }
@@ -379,6 +345,40 @@ img { max-width: 100%; height: auto; display: block; }
 .press-item blockquote { margin: 10px 0 10px 20px; padding-left: 15px; border-left: 3px solid var(--psl-green); font-style: italic; color: #555; }
 .source-link { font-size: 0.9rem; font-weight: 600; }
 
+/* Ludowcy Page */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.people-section { background-color: var(--light-grey); padding: 35px 0 60px; }
+.people-banner { width: 50%; background-color: var(--psl-green); padding: 38px 40px; margin-bottom: 80px; }
+.people-banner h2 { color: var(--light-text); text-align: right; text-transform: uppercase; font-size: 1.6rem; font-weight: 400; margin: 0; }
+.people-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 60px 30px; }
+.people-grid-lead { grid-template-columns: repeat(2, 210px); justify-content: center; column-gap: 107px; margin-bottom: 60px; }
+.person-card { text-align: center; }
+.person-photo { width: 100%; max-width: 210px; aspect-ratio: 1; margin: 0 auto 25px; background-color: var(--medium-grey); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.person-photo i.ph { font-size: 5rem; color: var(--psl-green); opacity: 0.35; }
+.person-photo img { width: 100%; height: 100%; object-fit: cover; }
+.person-social { display: flex; justify-content: center; gap: 6px; margin-bottom: 6px; }
+.person-social a { display: flex; padding: 5px; font-size: 1.35rem; line-height: 1; }
+.person-social a:hover, .person-social a:focus { text-decoration: none; }
+.person-card h3 { font-size: 1.5rem; font-weight: 400; color: var(--psl-green); margin-bottom: 0.5rem; }
+.person-role { text-transform: uppercase; font-size: 0.95rem; line-height: 1.5; margin: 0 auto; }
+section.council-section { background-color: var(--psl-green); }
+.council-section h2 { color: var(--light-text); text-align: left; text-transform: uppercase; font-size: 1.6rem; font-weight: 400; }
+.council-list { list-style: none; columns: 4; column-gap: 30px; color: var(--light-text); }
+.council-list li { break-inside: avoid; }
+@media (max-width: 992px) {
+    .people-banner { width: 75%; }
+    .people-grid { grid-template-columns: repeat(2, 1fr); }
+    .council-list { columns: 2; }
+}
+@media (max-width: 768px) {
+    .people-banner { width: 90%; padding: 25px 20px; margin-bottom: 50px; }
+    .people-banner h2, .council-section h2 { font-size: 1.2rem; }
+    .people-grid { gap: 40px 15px; margin-bottom: 40px; }
+    .person-card h3 { font-size: 1.15rem; }
+    .person-role { font-size: 0.8rem; }
+    .council-list { font-size: 0.9rem; column-gap: 15px; }
+}
+
 /* Jak Wstapic Page */
 .steps-container { display: grid; gap: 25px; margin-top: 2rem; max-width: 800px; margin-left: auto; margin-right: auto; }
 .step h3 { color: var(--psl-green); margin-bottom: 0.5rem; }
@@ -397,13 +397,11 @@ img { max-width: 100%; height: auto; display: block; }
 .contact-info a { color: var(--link-color); font-weight: 400; text-decoration: underline; }
 .contact-info a:hover { color: var(--psl-green-dark); }
 .map-embed { margin-top: 2rem; border-radius: 8px; overflow: hidden; border: 1px solid var(--medium-grey); }
-.contact-form { }
 .form-group { margin-bottom: 1.5rem; }
 .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--dark-text); }
 .form-group input, .form-group textarea { width: 100%; padding: 10px 12px; border: 1px solid var(--medium-grey); border-radius: 4px; font-family: var(--font-body); font-size: 1rem; transition: border-color var(--transition-speed), box-shadow var(--transition-speed); }
 .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--psl-green); box-shadow: 0 0 0 2px rgba(30, 132, 73, 0.2); }
 .form-group textarea { resize: vertical; min-height: 120px; }
-#contact-form button[type="submit"] { /* Uses .cta-button styles */ }
 .form-notice { font-size: 0.85rem; margin-top: 1.5rem; opacity: 0.7; text-align: left; }
 
 /* --- Clover List Style --- */
@@ -424,12 +422,18 @@ img { max-width: 100%; height: auto; display: block; }
 
 
 /* --- Responsiveness --- */
+/* Small laptops: keep all seven menu items on one line */
+@media (min-width: 993px) and (max-width: 1120px) {
+    .main-nav { white-space: nowrap; }
+    .main-nav > ul li { margin-left: 8px; }
+    .main-nav > ul li a { font-size: 0.85rem; }
+}
+
 @media (max-width: 992px) {
     .main-nav > ul { display: none; }
     .hamburger-menu { display: block; }
     /* Tablet column stacks */
-    .content-bio, .customization-columns, .contact-columns { grid-template-columns: 1fr; }
-    .bio-image { max-width: 350px; margin: 0 auto 2rem auto; }
+    .contact-columns { grid-template-columns: 1fr; }
     .contact-form-container { margin-top: 2rem; }
 }
 
@@ -443,8 +447,7 @@ img { max-width: 100%; height: auto; display: block; }
     .news-list-item { flex-direction: column; }
     .news-list-image { max-width: none; margin-bottom: 1rem; }
     /* Stack grid layouts */
-    /* Ensure needed grids are included */
-    .overview-grid, .gallery-grid, .benefits-grid, .product-grid, .apparel-grid, .customization-columns { grid-template-columns: 1fr; gap: 25px; }
+    .gallery-grid { grid-template-columns: 1fr; gap: 25px; }
     .contact-columns { gap: 30px; }
     .mobile-nav-overlay { width: 85%; }
 }

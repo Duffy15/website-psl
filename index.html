@@ -8,12 +8,14 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
     <link href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" rel="stylesheet">
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css" />
 
+    <link rel="preload" as="image" href="images/background1.webp" fetchpriority="high">
     <link rel="stylesheet" href="style.css">
 
     </head>
@@ -23,29 +25,31 @@
             <nav class="main-nav container">
                 <div class="logo">
                     <a href="index.html">
-                        <i class="ph ph-clover logo-icon"></i> PSL Krotoszyn
+                        <i class="ph ph-clover logo-icon" aria-hidden="true"></i> PSL Krotoszyn
                     </a>
                 </div>
                 <ul>
                     <li><a href="index.html">Strona Główna</a></li>
                     <li><a href="aktualnosci.html">Aktualności</a></li>
+                    <li><a href="ludowcy.html">Ludowcy</a></li>
                     <li><a href="galeria.html">Galeria zdjęć</a></li>
                     <li><a href="prasa.html">Przegląd prasy</a></li>
                     <li><a href="jak-wstapic.html">Jak wstąpić?</a></li>
                     <li><a href="kontakt.html">Kontakt</a></li>
                 </ul>
-                <button class="hamburger-menu" aria-label="Toggle Menu" aria-expanded="false">
-                    <i class="ph ph-list"></i> </button>
+                <button class="hamburger-menu" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <i class="ph ph-list" aria-hidden="true"></i> </button>
             </nav>
         </header>
 
-        <div class="mobile-nav-overlay">
-             <button class="close-nav" aria-label="Close Menu">
-                <i class="ph ph-x"></i> </button>
+        <div class="mobile-nav-overlay" id="mobile-nav">
+             <button class="close-nav" type="button" aria-label="Zamknij menu">
+                <i class="ph ph-x" aria-hidden="true"></i> </button>
             <nav class="overlay-nav">
                  <ul>
                     <li><a href="index.html">Strona Główna</a></li>
                     <li><a href="aktualnosci.html">Aktualności</a></li>
+                    <li><a href="ludowcy.html">Ludowcy</a></li>
                     <li><a href="galeria.html">Galeria zdjęć</a></li>
                     <li><a href="prasa.html">Przegląd prasy</a></li>
                     <li><a href="jak-wstapic.html">Jak wstąpić?</a></li>
@@ -57,11 +61,11 @@
         <main>
             <section class="hero-section fade-in-section">
                  <div class="hero-bg-slideshow">
-        <div class="hero-bg-slide active" style="background-image: url('images/background1.jpg');"></div>
-        <div class="hero-bg-slide" style="background-image: url('images/background1.jpg');"></div>
-        <div class="hero-bg-slide" style="background-image: url('images/background2.jpg');"></div>
-        <div class="hero-bg-slide" style="background-image: url('images/background3.jpg');"></div>
-        <div class="hero-bg-slide" style="background-image: url('images/background4.jpg');"></div>
+        <div class="hero-bg-slide active" style="background-image: url('images/background1.webp');"></div>
+        <div class="hero-bg-slide" data-bg="images/background1.webp"></div>
+        <div class="hero-bg-slide" data-bg="images/background2.webp"></div>
+        <div class="hero-bg-slide" data-bg="images/background3.webp"></div>
+        <div class="hero-bg-slide" data-bg="images/background4.webp"></div>
         </div>
                 <div class="container hero-content">
                     <h1>PSL Krotoszyn</h1>
@@ -73,7 +77,7 @@
 
 <section class="full-width-image-banner">
     <div class="container">
-    <img src="images/unia-polska.jpeg" alt="Image for banner" class="banner-image">
+    <img src="images/unia-polska.jpeg" width="1440" height="100" alt="Image for banner" class="banner-image">
     </div>
 </section>
             
@@ -82,53 +86,53 @@
                     <div class="swiper-wrapper">
                         <div class="swiper-slide slider-item">
                             <a href="https://www.psl.pl/">
-                                <img src="images/slider/placeholder1.png" alt="Slider Image 1">
+                                <img src="images/slider/placeholder1.webp" width="512" height="512" decoding="async" alt="Slider Image 1">
                                 </a>
                         </div>
                         <div class="swiper-slide slider-item">
                             <a href="https://www.youtube.com/@nowePSL">
-                                <img src="images/slider/placeholder2.png" alt="Slider Image 2">
+                                <img src="images/slider/placeholder2.webp" width="1000" height="667" decoding="async" alt="Slider Image 2">
                             </a>
                         </div>
                         <div class="swiper-slide slider-item">
                             <a href="https://www.facebook.com/nowePSL">
-                                <img src="images/slider/placeholder3.png" alt="Slider Image 3">
+                                <img src="images/slider/placeholder3.webp" width="1000" height="1000" decoding="async" alt="Slider Image 3">
                             </a>
                         </div>
                              <div class="swiper-slide slider-item">
                              <a href="https://www.facebook.com/MlodziLudowcy/">
-                                <img src="images/slider/placeholder5.jpg" alt="Slider Image 4">
+                                <img src="images/slider/placeholder5.webp" width="960" height="960" decoding="async" alt="Slider Image 4">
                             </a>
                         </div>
                         <div class="swiper-slide slider-item">
-                            <a href="[https://krotoszyn.pl/]">
-                                <img src="images/slider/placeholder4.jpg" alt="Slider Image 5">
+                            <a href="https://krotoszyn.pl/">
+                                <img src="images/slider/placeholder4.webp" width="1000" height="786" decoding="async" alt="Slider Image 5">
                             </a>
                         </div>
                 
                         <div class="swiper-slide slider-item">
                             <a href="https://www.psl.pl/">
-                                <img src="images/slider/placeholder1.png" alt="Slider Image 1">
+                                <img src="images/slider/placeholder1.webp" width="512" height="512" decoding="async" alt="Slider Image 1">
                                 </a>
                         </div>
                         <div class="swiper-slide slider-item">
                             <a href="https://www.youtube.com/@nowePSL">
-                                <img src="images/slider/placeholder2.png" alt="Slider Image 2">
+                                <img src="images/slider/placeholder2.webp" width="1000" height="667" decoding="async" alt="Slider Image 2">
                             </a>
                         </div>
                         <div class="swiper-slide slider-item">
                             <a href="https://www.facebook.com/nowePSL">
-                                <img src="images/slider/placeholder3.png" alt="Slider Image 3">
+                                <img src="images/slider/placeholder3.webp" width="1000" height="1000" decoding="async" alt="Slider Image 3">
                             </a>
                         </div>
                            <div class="swiper-slide slider-item">
                              <a href="https://www.facebook.com/MlodziLudowcy/">
-                                <img src="images/slider/placeholder5.jpg" alt="Slider Image 4">
+                                <img src="images/slider/placeholder5.webp" width="960" height="960" decoding="async" alt="Slider Image 4">
                             </a>
-                        
+                        </div>
                         <div class="swiper-slide slider-item">
-                            <a href="[https://krotoszyn.pl/]">
-                                <img src="images/slider/placeholder4.jpg" alt="Slider Image 5">
+                            <a href="https://krotoszyn.pl/">
+                                <img src="images/slider/placeholder4.webp" width="1000" height="786" decoding="async" alt="Slider Image 5">
                             </a>
                         </div>
                       
@@ -138,19 +142,19 @@
                     <h2>Ostatnie Aktualności</h2>
                     <div class="news-grid">
                         <article class="news-item">
-                            <img src="images/placeholder-news1.jpg" alt="Placeholder Image 1" class="news-image">
+                            <img src="images/placeholder-news1.jpg" alt="Placeholder Image 1" class="news-image" loading="lazy">
                             <h3>Spotkanie z Mieszkańcami [Data]</h3>
                             <p>Ważne dyskusje na temat [Temat]. Dziękujemy za liczne przybycie...</p>
                             <a href="aktualnosci.html#news-item-1" class="read-more">Czytaj więcej →</a>
                         </article>
                         <article class="news-item">
-                             <img src="images/placeholder-news2.jpg" alt="Placeholder Image 2" class="news-image">
+                             <img src="images/placeholder-news2.jpg" alt="Placeholder Image 2" class="news-image" loading="lazy">
                             <h3>Nowa Inicjatywa PSL Krotoszyn</h3>
                             <p>Przedstawiliśmy projekt dotyczący [Szczegóły inicjatywy]...</p>
                             <a href="aktualnosci.html#news-item-2" class="read-more">Czytaj więcej →</a>
                         </article>
                         <article class="news-item">
-                             <img src="images/placeholder-news3.jpg" alt="Placeholder Image 3" class="news-image">
+                             <img src="images/placeholder-news3.jpg" alt="Placeholder Image 3" class="news-image" loading="lazy">
                             <h3>Franciszek Marszałek o [Temat Wypowiedzi]</h3>
                             <p>Nasz lider zabrał głos w sprawie [Krótki opis]...</p>
                             <a href="franciszek-marszalek.html" class="read-more">Więcej o F. Marszałku →</a>
@@ -204,8 +208,8 @@
                 <p>© <span id="currentYear"></span> PSL Krotoszyn. Wszelkie prawa zastrzeżone.</p>
                 </div>
         </footer>
-    </div> <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    </div> <script src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js" defer></script>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
